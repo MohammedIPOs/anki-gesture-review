@@ -65,3 +65,7 @@ Turn on `debug_log` in Config, reproduce the problem, then read `user_files/debu
 ## Third-party
 
 `gesture_review/web/mediapipe/` (`@mediapipe/tasks-vision` 0.10.14), `gesture_review/web/gesture_recognizer.task`, `gesture_review/web/selfie_segmenter.tflite` and `gesture_review/web/blaze_face_short_range.tflite` are © Google, Apache License 2.0. See `gesture_review/web/mediapipe/LICENSE`.
+
+## License
+
+MIT, see [LICENSE](LICENSE). The third-party files listed above keep their own Apache 2.0 license.
