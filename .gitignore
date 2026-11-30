@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+gesture_review/user_files/
+gesture_review/meta.json
+*.ankiaddon
+.DS_Store

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Gesture Review camera</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="tracker.css">
+</head>
+<body>
+  <div id="stage" title="Click to pause / resume gesture detection">
+    <video id="video" playsinline muted></video>
+    <canvas id="canvas"></canvas>
+    <div id="status" class="pill loading">Loading hand model…</div>
+    <div id="toast"></div>
+    <div id="hud">
+      <div id="bar"><div id="fill"></div></div>
+      <div id="readout"><span id="gesture">no hand</span><span id="score"></span></div>
+    </div>
+  </div>
+  <div id="legend"></div>
+  <script type="module" src="tracker.js"></script>
+</body>
+</html>

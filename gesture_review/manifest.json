@@ -1,0 +1,6 @@
+{
+    "package": "gesture_review",
+    "name": "Gesture Review (webcam hand gestures)",
+    "min_point_version": 231000,
+    "human_version": "0.2.0"
+}
