@@ -23,7 +23,9 @@ A rating gesture on the question side only reveals the answer, so repeat it to r
 
 ## Install
 
-**Easiest:** download `gesture_review.ankiaddon` from the [latest release](../../releases/latest) and double-click it. You can also use Anki → Tools → Add-ons → Install from file. Then restart Anki.
+**Easiest, from AnkiWeb:** in Anki go to Tools → Add-ons → Get Add-ons, paste the code `1393215679`, then restart Anki. ([AnkiWeb page](https://ankiweb.net/shared/info/1393215679))
+
+**From GitHub:** download `gesture_review.ankiaddon` from the [latest release](../../releases/latest) and double-click it, or use Anki → Tools → Add-ons → Install from file. Then restart Anki.
 
 **From source:** run `python build.py` to produce `gesture_review.ankiaddon`, or copy the `gesture_review/` folder into Anki's add-ons folder. On macOS that folder is `~/Library/Application Support/Anki2/addons21/`; on Windows it's `%APPDATA%\Anki2\addons21\`.
 
